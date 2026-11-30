@@ -318,7 +318,7 @@ define([
             }
             if (page_edit_text && me.documentHolder.btnEditText && me.documentHolder.btnEditText.cmpEl) {
                 me.documentHolder.btnEditText.cmpEl.parent().hide().prev('.separator').hide();
-            } else if (!page_edit_text && me.documentHolder.btnEditText && me.documentHolder.btnEditText.cmpEl){
+            } else if (!page_edit_text && me.mode.isEditTextSupport && me.documentHolder.btnEditText && me.documentHolder.btnEditText.cmpEl){
                 me.documentHolder.btnEditText.cmpEl.parent().show().prev('.separator').show();
             }
             if (this.mode && this.mode.isEdit && this.mode.isPDFEdit) {
